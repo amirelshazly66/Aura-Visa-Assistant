@@ -1,0 +1,19 @@
+{
+  "name": "@aura/almaviva-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@aura/selector-config": "file:../selector-config",
+    "@aura/shared-types": "file:../shared-types"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  }
+}

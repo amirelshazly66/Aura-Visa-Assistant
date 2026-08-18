@@ -1,0 +1,16 @@
+{
+  "name": "@aura/workflow-engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@aura/shared-types": "file:../shared-types",
+    "@aura/validation": "file:../validation"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  }
+}

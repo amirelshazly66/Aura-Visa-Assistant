@@ -1,0 +1,31 @@
+{
+  "name": "aura-visa-operations",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AURA Visa Operations System - monorepo (extension + control center + packages + mock simulator)",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "mock/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "test:all": "npm test && npm run test:e2e",
+    "build": "npm run build --workspaces --if-present",
+    "build:extension": "npm run build -w apps/extension",
+    "build:control-center": "npm run build -w apps/control-center",
+    "check:rust": "npm run check:rust -w apps/control-center",
+    "simulator": "npm run start -w mock/almaviva-simulator"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^7.3.0",
+    "vitest": "^3.0.5"
+  }
+}

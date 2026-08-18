@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "AURA Visa Assistant",
+  "version": "0.1.0",
+  "description": "مساعد عمليات التأشيرات — يراقب الحالة ويساعد المشغّل عبر واجهة الموقع الرسمية فقط",
+  "permissions": ["storage", "sidePanel", "tabs", "notifications"],
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "http://localhost/*",
+    "https://egy.almaviva-visa.it/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' ws://127.0.0.1:* ws://localhost:*"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.1/*",
+        "http://localhost/*",
+        "https://egy.almaviva-visa.it/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "AURA Visa Assistant"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@aura/validation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "@aura/shared-types": "file:../shared-types",
+    "zod": "^3.25.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

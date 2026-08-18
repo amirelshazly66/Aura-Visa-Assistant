@@ -1,0 +1,29 @@
+{
+  "name": "aura-control-center",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AURA Control Center - desktop operator dashboard (Tauri 2 + React, Arabic RTL)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "check:rust": "cargo check --manifest-path src-tauri/Cargo.toml",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@aura/shared-types": "file:../../packages/shared-types",
+    "@tauri-apps/api": "^2.5.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^7.3.0"
+  }
+}

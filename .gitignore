@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-electron/
+out/
+coverage/
+playwright-report/
+test-results/
+*.log
+.env
+.env.local
+src-tauri/target/
+src-tauri/gen/
+apps/control-center/src-tauri/target/
+.DS_Store
+Thumbs.db
+*.vsix
